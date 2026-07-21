@@ -4,7 +4,7 @@
     {
         public void DisplayMessage()
         {
-            Console.WriteLine("Hello from Demo.Domain!");
+            Console.WriteLine("check in");
         }
     }
 }
